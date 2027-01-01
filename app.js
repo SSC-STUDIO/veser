@@ -49,11 +49,9 @@
     }
   }
 
-  /* Clipboard helper: works on HTTPS and falls back for plain HTTP mirrors */
-  function copyText(text) {
-    if (navigator.clipboard && window.isSecureContext) {
-      return navigator.clipboard.writeText(text);
-    }
+  /* Clipboard helper: works on HTTPS, falls back for plain HTTP mirrors and
+     for browsers that deny the async clipboard API to synthetic clicks. */
+  function legacyCopy(text) {
     return new Promise(function (resolve, reject) {
       try {
         var ta = document.createElement('textarea');
@@ -65,6 +63,7 @@
         document.body.appendChild(ta);
         ta.focus();
         ta.select();
+        ta.setSelectionRange(0, text.length);
         var ok = document.execCommand('copy');
         document.body.removeChild(ta);
         ok ? resolve() : reject(new Error('copy failed'));
@@ -72,6 +71,15 @@
         reject(err);
       }
     });
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text).catch(function () {
+        return legacyCopy(text);
+      });
+    }
+    return legacyCopy(text);
   }
 
   var copyBtn = document.getElementById('copy-sha256');
