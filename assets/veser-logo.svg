@@ -1,0 +1,69 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Veser logo mark</title>
+  <desc>Veser logo: a smooth rounded V in brand teal on a deep teal-dark tile, with a warm four-point spark at the upper right — the "alive" accent of the brand.</desc>
+  <defs>
+    <linearGradient id="tile" x1="140" y1="90" x2="880" y2="940" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#13322C"/>
+      <stop offset="0.5" stop-color="#0D1F1C"/>
+      <stop offset="1" stop-color="#0A1513"/>
+    </linearGradient>
+    <radialGradient id="topAura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(340 160) rotate(55) scale(520 360)">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.16"/>
+      <stop offset="0.6" stop-color="#2DD4BF" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="warmAura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(512 800) scale(300 190)">
+      <stop offset="0" stop-color="#FBBF24" stop-opacity="0.14"/>
+      <stop offset="0.62" stop-color="#FBBF24" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mark" x1="512" y1="270" x2="512" y2="730" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8CF5E0"/>
+      <stop offset="0.45" stop-color="#34D3BB"/>
+      <stop offset="1" stop-color="#0E9F8A"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="752" y1="152" x2="752" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDE68A"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <filter id="glow" x="180" y="120" width="680" height="680" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="20" stdDeviation="30" flood-color="#2DD4BF" flood-opacity="0.22"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect x="64" y="64" width="896" height="896" rx="214" fill="url(#tile)"/>
+  <rect x="64" y="64" width="896" height="896" rx="214" fill="url(#topAura)"/>
+  <rect x="64" y="64" width="896" height="896" rx="214" fill="url(#warmAura)"/>
+  <rect x="78" y="78" width="868" height="868" rx="200" stroke="#8CF5E0" stroke-opacity="0.07" stroke-width="2"/>
+
+  <g filter="url(#glow)">
+    <!-- Smooth rounded V: two arms meeting in a soft curved vertex. -->
+    <path
+      d="
+        M 286 296
+        C 296 280 320 276 336 288
+        L 512 566
+        L 688 288
+        C 704 276 728 280 738 296
+        C 746 308 746 322 738 334
+        L 556 692
+        C 534 724 490 724 468 692
+        L 286 334
+        C 278 322 278 308 286 296
+        Z"
+      fill="url(#mark)"
+    />
+    <!-- Warm four-point spark — the lively accent. -->
+    <path
+      d="
+        M 752 152
+        C 758 194 772 208 814 216
+        C 772 224 758 238 752 280
+        C 746 238 732 224 690 216
+        C 732 208 746 194 752 152
+        Z"
+      fill="url(#spark)"
+    />
+  </g>
+</svg>

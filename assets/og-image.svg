@@ -1,0 +1,64 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 60) rotate(130) scale(520 420)">
+      <stop offset="0" stop-color="#34D3BB" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#34D3BB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 610) rotate(-50) scale(480 320)">
+      <stop offset="0" stop-color="#FBBF24" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="196" y1="196" x2="760" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".58" stop-color="#8CF5E0"/>
+      <stop offset="1" stop-color="#FBBF24"/>
+    </linearGradient>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" stroke="#8CF5E0" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="#0A1714"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+
+  <!-- decorative window -->
+  <g opacity=".9">
+    <rect x="760" y="138" width="360" height="354" rx="26" fill="#0D201B" stroke="#1E463D" stroke-width="2"/>
+    <rect x="760" y="138" width="360" height="44" rx="26" fill="#102720"/>
+    <circle cx="790" cy="160" r="5" fill="#F87171" opacity=".8"/>
+    <circle cx="808" cy="160" r="5" fill="#FBBF24" opacity=".85"/>
+    <circle cx="826" cy="160" r="5" fill="#34D3BB"/>
+    <rect x="782" y="206" width="150" height="10" rx="5" fill="#34D3BB" opacity=".35"/>
+    <rect x="782" y="230" width="108" height="8" rx="4" fill="#8CF5E0" opacity=".16"/>
+    <rect x="782" y="252" width="130" height="8" rx="4" fill="#8CF5E0" opacity=".1"/>
+    <rect x="784" y="294" width="312" height="42" rx="14" fill="#174B40" stroke="#2C7A69" stroke-width="1.5"/>
+    <rect x="804" y="309" width="180" height="10" rx="5" fill="#D9F8F1" opacity=".72"/>
+    <rect x="784" y="354" width="312" height="86" rx="16" fill="#0B1A16" stroke="#1D4038" stroke-width="1.5"/>
+    <circle cx="812" cy="380" r="7" fill="#34D3BB" opacity=".9"/>
+    <rect x="830" y="375" width="146" height="9" rx="4.5" fill="#B9D9D2" opacity=".55"/>
+    <circle cx="812" cy="408" r="7" fill="#34D3BB" opacity=".55"/>
+    <rect x="830" y="403" width="112" height="9" rx="4.5" fill="#B9D9D2" opacity=".4"/>
+    <rect x="782" y="456" width="250" height="8" rx="4" fill="#FBBF24" opacity=".55"/>
+    <circle cx="1050" cy="160" r="26" fill="#FBBF24" opacity=".25" filter="url(#soft)"/>
+  </g>
+
+  <image href="veser-logo.svg" x="76" y="74" width="96" height="96"/>
+  <text x="190" y="140" fill="#EAF7F3" font-family="Inter, Noto Sans CJK SC, sans-serif" font-size="38" font-weight="700" letter-spacing="-.5">Veser</text>
+  <rect x="316" y="108" width="144" height="40" rx="20" fill="#34D3BB" fill-opacity=".12" stroke="#34D3BB" stroke-opacity=".4"/>
+  <text x="388" y="136" text-anchor="middle" fill="#7CF0DE" font-family="Inter, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600">6.3 Astra</text>
+
+  <text x="76" y="300" fill="url(#title)" font-family="Noto Sans CJK SC, Inter, sans-serif" font-size="86" font-weight="800" letter-spacing="-2">下载 Veser</text>
+  <text x="78" y="368" fill="#BBD6CF" font-family="Noto Sans CJK SC, Inter, sans-serif" font-size="35" font-weight="500">让 AI 真正替你做完一件事</text>
+
+  <rect x="78" y="448" width="512" height="62" rx="18" fill="#0F2B25" stroke="#27564C" stroke-width="1.5"/>
+  <circle cx="112" cy="479" r="15" fill="#34D3BB" fill-opacity=".16" stroke="#34D3BB" stroke-opacity=".45"/>
+  <path d="M112 471v13m0 0-5-5m5 5 5-5" stroke="#7CF0DE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="140" y="487" fill="#E2F4EF" font-family="Inter, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="600">Windows 10 / 11 · 64 位 · 约 86.6 MB</text>
+
+  <text x="78" y="566" fill="#6F938A" font-family="Inter, Noto Sans CJK SC, sans-serif" font-size="20">Veser-6.3-Astra-setup.exe · SHA-256 校验 · 2027-01-01</text>
+</svg>
