@@ -3,7 +3,7 @@
 Veser 6.3 Astra 的公开下载页面与安装包镜像。
 
 - 在线地址：<https://ssc-studio.github.io/veser/>
-- 国内镜像：<http://veser.39.103.57.85.nip.io/>
+- 国内镜像：<https://39.103.57.85:8443/veser-download/>
 - 安装包：`Veser-6.3-Astra-setup.exe`（86,576,848 字节，约 86.6 MB）
 - SHA-256：`b4715c8645f3eb587facb64178b6d615084514d62447c88b880706cc9b178db9`
 
