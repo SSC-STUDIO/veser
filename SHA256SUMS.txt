@@ -1,1 +1,1 @@
-b4715c8645f3eb587facb64178b6d615084514d62447c88b880706cc9b178db9  Veser-6.3-Astra-setup.exe
+33b882846b95d5aae8f6ccd1e3ffdfdbe9277ee3934baaf9cccf87271ea6b742  Veser-setup.exe
