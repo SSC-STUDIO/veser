@@ -110,9 +110,4 @@
     });
   });
 
-  Array.prototype.forEach.call(document.querySelectorAll('[data-mirror]'), function (link) {
-    link.addEventListener('click', function () {
-      showToast('正在通过国内镜像线路下载，文件与主站完全相同，SHA-256 一致。');
-    });
-  });
 })();

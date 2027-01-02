@@ -4,8 +4,7 @@ Veser 6.3 Astra 的公开下载页面与安装包镜像。
 
 - PinMe 主站：<https://veser.pinme.dev/>（域名 `veser` 已绑定，永久有效）
 - PinMe 直链：<https://veser.pinme.dev/Veser-setup.exe>
-- GitHub Pages 备用：<https://ssc-studio.github.io/veser/>
-- 国内镜像：<https://39.103.57.85:8443/veser-download/>
+- GitHub Pages 备用入口：<https://ssc-studio.github.io/veser/>
 - 安装包：`Veser-setup.exe`（86,564,410 字节，约 86.6 MB，2027-01-02 构建）
 - SHA-256：`33b882846b95d5aae8f6ccd1e3ffdfdbe9277ee3934baaf9cccf87271ea6b742`
 
